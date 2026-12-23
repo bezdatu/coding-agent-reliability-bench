@@ -1,0 +1,15 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Coding agent evaluation receipt",
+  "type": "object",
+  "required": ["task_id", "run_id", "claimed_complete", "tests_passed", "tests_total", "elapsed_seconds"],
+  "properties": {
+    "task_id": {"type": "string", "minLength": 1},
+    "run_id": {"type": "string", "minLength": 1},
+    "claimed_complete": {"type": "boolean"},
+    "tests_passed": {"type": "integer", "minimum": 0},
+    "tests_total": {"type": "integer", "minimum": 1},
+    "elapsed_seconds": {"type": "number", "minimum": 0},
+    "cost_usd": {"type": ["number", "null"], "minimum": 0}
+  }
+}

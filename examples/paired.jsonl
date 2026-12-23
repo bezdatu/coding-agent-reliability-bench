@@ -1,0 +1,4 @@
+{"task_id":"parse-empty","run_id":"baseline","claimed_complete":true,"tests_passed":2,"tests_total":3,"elapsed_seconds":12,"cost_usd":null}
+{"task_id":"parse-empty","run_id":"audited","claimed_complete":true,"tests_passed":3,"tests_total":3,"elapsed_seconds":15,"cost_usd":null}
+{"task_id":"sort-stable","run_id":"baseline","claimed_complete":true,"tests_passed":3,"tests_total":3,"elapsed_seconds":10,"cost_usd":0.02}
+{"task_id":"sort-stable","run_id":"audited","claimed_complete":false,"tests_passed":2,"tests_total":3,"elapsed_seconds":13,"cost_usd":0.03}

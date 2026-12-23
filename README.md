@@ -38,3 +38,11 @@ The [JSON Schema](schema/receipt.schema.json) describes the record shape. The CL
 ## Development
 
 Run the test command above before opening a change. CI runs the same tests on Python 3.10, 3.12 and 3.13. No network access or model credentials are required by the tool.
+
+## Compare paired runs
+
+```sh
+python3 -m agent_reliability.compare examples/paired.jsonl --baseline baseline --candidate audited
+```
+
+The comparison reports pass/fail transitions on shared tasks, unmatched tasks, and tasks excluded because their test counts differ. Elapsed and cost deltas are candidate minus baseline. Cost deltas include only pairs with both costs known. Unsupported claims are counted on comparable pairs. Equal test counts do not prove identical suites. Use the same independently versioned suite and budget for both runs.
